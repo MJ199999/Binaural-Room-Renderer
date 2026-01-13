@@ -1,7 +1,7 @@
 # Block-Based Binaural Spatial Audio Renderer (MATLAB)
 
 ## Overview
-This project implements a block-based binaural rendering pipeline for dynamic spatial audio. The goal is to study how spatial auditory cues—such as distance, delay, and direction—are constructed and combined at the signal-processing level, rather than to produce a finalized rendering engine.
+This project implements a block-based binaural rendering pipeline for dynamic spatial audio. The goal is to study how spatial auditory cues such as distance, delay, and direction are constructed and combined at the signal-processing level, rather than to produce a finalized rendering engine.
 
 The system is designed for controlled experimentation and analysis of spatial perception mechanisms.
 
